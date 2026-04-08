@@ -1,16 +1,13 @@
-## Hi there 👋
+# Hapsiel 👋
 
-<!--
-**Hapsielchik/Hapsielchik** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+**IT Technician & Godot Engine Learner**
 
-Here are some ideas to get you started:
+Hardware specialist with 6+ years of experience. I am currently exploring game development to test a simple theory: *If you can Google effectively, you can learn and build anything.*
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+- 🌱 **My Superpower:** Information retrieval. I might not know the code by heart, but I know how to find, filter, and apply the right solutions.
+- 🛠️ **Stack:** Godot Engine, Git, Hardware Diagnostics, Advanced Google Search.
+- 🎯 **Goal:** Mastering Godot mechanics one prototype at a time.
+
+---
+
+👇 *Explore my Godot experiments below.*
